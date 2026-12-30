@@ -2,7 +2,10 @@
 
 Este repositorio contiene el análisis realizado durante el Sprint Final del caso Diagnóstico estratégico integral para RappiPlus.
 
-Los datasets `rappiplus_orders_raw.csv`, `rappiplus_catalog.csv` y `rappiplus_marketing_spend.csv` incluyen órdenes de clientes con valores faltantes, sentinels, outliers y problemas de calidad.
+Trabajé con 3 datasets:\ 
+`rappiplus_orders_raw.csv` → cada fila representa un pedido realizado en la plataforma (fecha, pais, precio unitario, cantidad)\
+`rappiplus_catalog.csv` → cada fila representa un producto disponible en la plataforma (nombre producto, categoria, proveedor)
+`rappiplus_marketing_spend.csv` → cada fila representa una inversión en marketing realizada en un país y canal específico (pais, canal, gasto)
 
 ## 📂 Contenido del repositorio
 
