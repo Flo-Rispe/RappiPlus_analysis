@@ -13,12 +13,6 @@ Los datasets `rappiplus_orders_raw.csv`, `rappiplus_catalog.csv` y `rappiplus_ma
 
 ## ▶ Cómo abrir el notebook en Google Colab
 
-Haz clic en el siguiente botón:
-
-[![Open In Colab](https://cnt-c80718b3-7c31-435e-8552-ce43f549ef9b.containerhub.tripleten-services.com/notebooks/S12%20Estudiante_Proyecto_Final.ipynb)](URL_DEL_NOTEBOOK_EN_GITHUB)
-
-O:
-
 1. Abre el archivo `.ipynb` en GitHub
 2. Haz clic en **Open in Colab**
 
