@@ -15,7 +15,7 @@ Los datasets `rappiplus_orders_raw.csv`, `rappiplus_catalog.csv` y `rappiplus_ma
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab](https://cnt-f6327a1a-e48a-424e-a725-268211957dd2.containerhub.tripleten-services.com/notebooks/S12%20Estudiante_Proyecto_Final.ipynb)](URL_DEL_NOTEBOOK_EN_GITHUB)
+[![Open In Colab](https://cnt-c80718b3-7c31-435e-8552-ce43f549ef9b.containerhub.tripleten-services.com/notebooks/S12%20Estudiante_Proyecto_Final.ipynb)](URL_DEL_NOTEBOOK_EN_GITHUB)
 
 O:
 
